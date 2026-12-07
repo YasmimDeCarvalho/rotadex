@@ -11,7 +11,7 @@ Planning a trip often means switching between maps, travel websites, flight sear
 
 RotaDex is an AI-assisted travel planning application. You can start with a destination in mind or discover one through conversation, explore recommendations on a map, save your favorite places and build a budget as your plans take shape.
 
-The project was developed as our final team project at Le Wagon, batch #2395.
+The project was developed with my team at Le Wagon, batch #2395.
 
 **Live demo:** [RotaDex on Heroku](https://rota-surfin-web.herokuapp.com/)
 
