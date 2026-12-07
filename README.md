@@ -31,19 +31,19 @@ The project was developed with my team at Le Wagon, batch #2395.
 
 ### Home and destination discovery
 
-![RotaDex homepage and destination discovery](docs/screenshots/homepage.webp)
+![RotaDex homepage and destination discovery](docs/screenshots/homepage.jpg)
 
 ### My trips
 
-![Trip collection with destination images and travel details](docs/screenshots/my-trips.webp)
+![Trip collection with destination images and travel details](docs/screenshots/my-trips.jpg)
 
 ### Travel assistant
 
-![AI travel assistant with interactive map and place recommendations](docs/screenshots/travel-assistant.webp)
+![AI travel assistant with interactive map and place recommendations](docs/screenshots/travel-assistant.jpg)
 
 ### Trip and budget overview
 
-![Trip dashboard with planned expenses and remaining budget](docs/screenshots/budget-overview.webp)
+![Trip dashboard with planned expenses and remaining budget](docs/screenshots/budget-overview.jpg)
 
 ## Tech stack
 
